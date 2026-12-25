@@ -2339,6 +2339,15 @@ export const MCP_SERVERS: McpServer[] = [
     oauth: { mode: McpConnectionAuthModeEnum.Dcr },
   },
   {
+    id: 'thine',
+    name: 'Thine',
+    description: 'Search conversations, meeting notes, and transcripts recorded in Thine.',
+    url: 'https://mcp.thine.com/mcp',
+    category: 'productivity',
+    popular: false,
+    oauth: { mode: McpConnectionAuthModeEnum.Dcr },
+  },
+  {
     id: 'third-bridge',
     name: 'Third Bridge',
     description: 'Connect Third Bridge to your agent via the managed runtime provider.',
